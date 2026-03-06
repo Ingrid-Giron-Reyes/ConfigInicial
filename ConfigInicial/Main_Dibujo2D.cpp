@@ -59,7 +59,7 @@ int main() {
 
 	// Set up vertex data (and buffer(s)) and attribute pointers
 	float vertices[] = {
-		0.5f,  0.5f, 0.0f,    1.0f,0.0f,0.0f,  // top right
+		0.5f,  0.5f, 0.0f,    1.0f,1.0f,0.0f,  // top right
 		0.5f, -0.5f, 0.0f,    1.0f,1.0f,0.0f,  // bottom right
 		-0.5f, -0.5f, 0.0f,   1.0f,0.0f,1.0f,  // bottom left
 		-0.5f,  0.5f, 0.0f,   1.0f,1.0f,0.0f, // top left 
@@ -120,13 +120,13 @@ int main() {
 		glBindVertexArray(VAO);
 
 
-		glPointSize(1);
-		glDrawArrays(GL_POINTS, 0, 1);
+		//glPointSize(10);
+		//glDrawArrays(GL_POINTS, 0, 4);
 
-		//glDrawArrays(GL_LINES,0,2);
+		//glDrawArrays(GL_LINES,0,4);
 		//glDrawArrays(GL_LINE_LOOP,0,4);
 
-		//glDrawArrays(GL_TRIANGLES,0,3);
+		glDrawArrays(GL_TRIANGLES,0,3);
 		//glDrawElements(GL_TRIANGLES, 3,GL_UNSIGNED_INT,0);
 
 
